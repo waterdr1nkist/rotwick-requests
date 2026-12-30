@@ -2,6 +2,12 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, later that morning**
+- The Cairn Road and The Blind Light rebuilt: a real mountainside, a black reef under a turning light
+- The Stilled Sea and The Abbey of the Unslept rebuilt: a frozen swell with a ship in it, a cloister round a wrapped bell
+- First Watch rebuilt: a climb out of the smoke, under the stars, into the dawn
+- Every area now has its own smith, its own place for knots, and three new arenas
+
 **31 Dec, morning**
 - The Sinking Mile rebuilt: real marshland, a drowned village, new arenas, and a smith in the attic of a sunk house
 - Wrackhaven rebuilt: a town on the quay, houses made of hulls, new arenas, and a smith inside the great ship

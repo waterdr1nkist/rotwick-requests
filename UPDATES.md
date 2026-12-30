@@ -2,6 +2,11 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, morning**
+- The Sinking Mile rebuilt: real marshland, a drowned village, new arenas, and a smith in the attic of a sunk house
+- Wrackhaven rebuilt: a town on the quay, houses made of hulls, new arenas, and a smith inside the great ship
+- Somebody new to talk to at both camps, and a place to tie knots
+
 **31 Dec, early morning**
 - Old Quern: new arena (a threshing barn), new moves, an opening scene. Use the posts
 - The Rook Reeve: new arena in a storm, new moves, an opening scene. Watch the lightning
@@ -29,4 +34,4 @@ Newest first. Rejoin the game to get it.
 - New weapon: the Scythe, from The Gleaner
 - Free level reset at any bonfire. Bosses get stronger the further you go
 
-**Next:** the same detail for the other areas, starting with The Sinking Mile
+**Next:** the same detail for the other areas, starting with The Cairn Road

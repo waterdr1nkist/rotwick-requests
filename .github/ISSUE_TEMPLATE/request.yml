@@ -1,0 +1,40 @@
+name: Game request
+description: Something too easy, too hard or broken, or an idea
+title: "[Request] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of request is it?
+      options:
+        - Bug
+        - Too hard
+        - Too easy
+        - Idea
+        - Look and sound
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game?
+      placeholder: "For example: The Tallow Mother, phase 2"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What happens now?
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What would you like instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      description: What you were doing, with your level and weapon if you know them.

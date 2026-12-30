@@ -2,6 +2,11 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, early morning**
+- Old Quern: new arena (a threshing barn), new moves, an opening scene. Use the posts
+- The Rook Reeve: new arena in a storm, new moves, an opening scene. Watch the lightning
+- Three new gates and finished models in The Unreaped Acre
+
 **31 Dec, late**
 - The Unreaped Acre is much more detailed, with fields, farms and hills all round it
 - You can go into the windmill: a smith works inside
@@ -24,4 +29,4 @@ Newest first. Rejoin the game to get it.
 - New weapon: the Scythe, from The Gleaner
 - Free level reset at any bonfire. Bosses get stronger the further you go
 
-**Next:** new arenas for Old Quern and The Rook Reeve, then more detailed areas
+**Next:** the same detail for the other areas, starting with The Sinking Mile

@@ -6,6 +6,7 @@ Newest first. Rejoin the game to get it.
 - The Unreaped Acre is much more detailed, with fields, farms and hills all round it
 - You can go into the windmill: a smith works inside
 - Knots are tied at the last sheaf by the camp, and there is somebody new to talk to
+- Menus: calmer colors, grouped settings, a fuller status page, pop-ups no longer cover a menu
 
 **31 Dec, night**
 - The Gleaner: new fight at night, in wheat that hides her and you, with an opening scene and her own sounds
@@ -23,4 +24,4 @@ Newest first. Rejoin the game to get it.
 - New weapon: the Scythe, from The Gleaner
 - Free level reset at any bonfire. Bosses get stronger the further you go
 
-**Next:** a second round on the menus, real models for Wrackhaven
+**Next:** new arenas for Old Quern and The Rook Reeve, then more detailed areas

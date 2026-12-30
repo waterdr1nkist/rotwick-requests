@@ -2,6 +2,8 @@
 
 Tell us what you'd change in the game: something too easy or too hard, a bug, or an idea.
 
+**[See what's new in the game](UPDATES.md)**, and which requests are done.
+
 ## How to send one
 
 1. Tell your AI assistant (such as Gemini) what happened, in your own words.

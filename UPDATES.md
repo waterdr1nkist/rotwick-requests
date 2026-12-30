@@ -8,6 +8,17 @@ Newest first. Everything here is in the game now. If you were already playing, l
 |---|---|
 | [#1 Map bug](https://github.com/waterdr1nkist/rotwick-requests/issues/1): the mouse was stuck when opening the map from other campfires | **Fixed** on 31 December |
 
+## 31 December 2026, night
+
+**New**
+- The Gleaner's fight is new. She hunts you through tall wheat, at night. The wheat can hide you too, and hiding has its uses.
+- Crouch: press C, the left stick on a controller, or the new button on a phone.
+- 13 weapon effects have their own look instead of the plain weapon.
+- The Gleaner has her own sounds and an opening scene. You can skip it.
+
+**Changed**
+- The left stick no longer opens the menu. Use M, or the small button left of the middle on a controller.
+
 ## 31 December 2026, evening
 
 **New**
@@ -35,6 +46,5 @@ Newest first. Everything here is in the game now. If you were already playing, l
 
 ## Being worked on
 
-- The Gleaner's fight: wheat thick enough to hide in, and a reason to do it.
-- New looks for weapons with an effect on them.
+- The Unreaped Acre: more to see, better land around it, and a windmill you can walk into.
 - Real models for Wrackhaven, the dry harbor.

@@ -2,6 +2,12 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, evening**
+- The Vigil now works at every bonfire: three bosses in a row, always the three of the area you are in
+- Every newer boss has a third phase in the Vigil, with new attacks, a new name and a short scene
+- Two players can keep a Vigil together in any area, from the same fire
+- Fixed: Old Quern could hit you several times with one swing in his third phase
+
 **31 Dec, afternoon**
 - Six Feet (greatsword) reworked: heavies plant a rot that stacks four times and lasts while you keep landing heavies ([#2](https://github.com/waterdr1nkist/rotwick-requests/issues/2))
 - All 24 new bosses now have an opening scene and light of their own, some with rain or snow

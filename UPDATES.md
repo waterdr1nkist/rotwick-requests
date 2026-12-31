@@ -6,6 +6,7 @@ Newest first. Rejoin the game to get it.
 - Six Feet (greatsword) reworked: heavies plant a rot that stacks four times and lasts while you keep landing heavies ([#2](https://github.com/waterdr1nkist/rotwick-requests/issues/2))
 - All 24 new bosses now have an opening scene and light of their own, some with rain or snow
 - Wrackhaven, The Cairn Road and The Blind Light have finished models, with a great ship on the quay and a sea cave under the lighthouse
+- The Abbey of the Unslept: a lamp of its own color hangs before each boss's door, so you can tell them apart
 
 **31 Dec, later that morning**
 - The Cairn Road and The Blind Light rebuilt: a real mountainside, a black reef under a turning light

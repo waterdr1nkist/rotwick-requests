@@ -3,6 +3,7 @@
 Newest first. Rejoin the game to get it.
 
 **31 Dec, night**
+- Reset your levels for free at any campfire, as often as you like: press "Reset levels, for free" twice, then place the points again. The button is much easier to see now ([#3](https://github.com/waterdr1nkist/rotwick-requests/issues/3))
 - The Lantern Kin: when one brother falls, the other picks up his weapon and kills him with it. There is a scene for each ending.
 - The dead brother stays as a ghost on the far side of the pool. He cannot be hit, and only strikes when his brother calls him.
 - Four new moves the two of them do together, two for each ending.

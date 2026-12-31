@@ -2,6 +2,12 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, midnight**
+- The travel map is redrawn: mountains, coast, windmill and lighthouse, with the three chapters named
+- Each place shows how far you are: not visited, visited, or all its bosses beaten, with a dot for each boss
+- The side panel shows which bosses are still awake and the level the place is made for
+- Double click a place to travel there at once
+
 **31 Dec, night**
 - Reset your levels for free at any campfire, as often as you like: press "Reset levels, for free" twice, then place the points again. The button is much easier to see now ([#3](https://github.com/waterdr1nkist/rotwick-requests/issues/3))
 - The Lantern Kin: when one brother falls, the other picks up his weapon and kills him with it. There is a scene for each ending.

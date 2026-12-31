@@ -8,6 +8,7 @@ Newest first. Rejoin the game to get it.
 - The one left standing takes his brother's weapon, heals a little and gains new attacks, so it matters who you beat first
 - Ground set on fire now burns in the color of the boss who lit it
 - When one of a pair falls, your lock-on moves to the other by itself
+- The Lantern Kin and The Eelwife have their finished models
 
 **31 Dec, evening**
 - The Vigil now works at every bonfire: three bosses in a row, always the three of the area you are in

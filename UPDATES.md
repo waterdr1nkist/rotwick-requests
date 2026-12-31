@@ -4,7 +4,7 @@ Newest first. Rejoin the game to get it.
 
 **31 Dec, afternoon**
 - Six Feet (greatsword) reworked: heavies plant a rot that stacks four times and lasts while you keep landing heavies ([#2](https://github.com/waterdr1nkist/rotwick-requests/issues/2))
-- 15 of the new bosses now have an opening scene and light of their own, some with rain or snow
+- All 24 new bosses now have an opening scene and light of their own, some with rain or snow
 - Wrackhaven and The Cairn Road have finished models, with a great ship on the quay
 
 **31 Dec, later that morning**

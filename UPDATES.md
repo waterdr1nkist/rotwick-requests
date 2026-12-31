@@ -2,6 +2,12 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, late evening**
+- The Lantern Kin (The Sinking Mile) redesigned as a real pair: one with a long boathook, one with two short hooks, each with his own moves and health bar
+- They throw the lantern much faster, and whoever catches it comes at you with a different style. Only he can be hurt
+- The one left standing takes his brother's weapon, heals a little and gains new attacks, so it matters who you beat first
+- Ground set on fire now burns in the color of the boss who lit it
+
 **31 Dec, evening**
 - The Vigil now works at every bonfire: three bosses in a row, always the three of the area you are in
 - Every newer boss has a third phase in the Vigil, with new attacks, a new name and a short scene

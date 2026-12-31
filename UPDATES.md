@@ -2,6 +2,11 @@
 
 Newest first. Rejoin the game to get it.
 
+**31 Dec, night**
+- The Lantern Kin: when one brother falls, the other picks up his weapon and kills him with it. There is a scene for each ending.
+- The dead brother stays as a ghost on the far side of the pool. He cannot be hit, and only strikes when his brother calls him.
+- Four new moves the two of them do together, two for each ending.
+
 **31 Dec, late evening**
 - The Lantern Kin (The Sinking Mile) redesigned as a real pair: one with a long boathook, one with two short hooks, each with his own moves and health bar
 - They throw the lantern much faster, and whoever catches it comes at you with a different style. Only he can be hurt

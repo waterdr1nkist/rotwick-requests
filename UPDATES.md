@@ -6,7 +6,7 @@ Newest first. Rejoin the game to get it.
 - The Vigil now works at every bonfire: three bosses in a row, always the three of the area you are in
 - Every newer boss has a third phase in the Vigil, with new attacks, a new name and a short scene
 - Two players can keep a Vigil together in any area, from the same fire
-- Finished models: a ship caught in the ice (The Stilled Sea), a painted cloister (The Abbey of the Unslept), and the mill yard, the inside of the mill and the hills (The Unreaped Acre)
+- Every area has finished models now. New today: the ship in the ice (The Stilled Sea), the painted cloister (The Abbey of the Unslept), the mill and its hills (The Unreaped Acre), and the nine stone masks and the great fire (First Watch)
 - Fixed: Old Quern could hit you several times with one swing in his third phase
 
 **31 Dec, afternoon**
